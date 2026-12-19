@@ -1,5 +1,16 @@
 # predictive_maintenance
 
-Exploratory predictive maintenance notebook using 180-day industrial sensor data (`pdm_180d.csv`) and an evaluation split (`omega_eval_month.csv`).
+Exploratory predictive maintenance notebook trained and evaluated on industrial sensor data.
 
-Open `notebook.ipynb` with Jupyter to review the analysis and outputs in `output/`.
+## Files
+
+- `notebook.ipynb` — Exploratory analysis and modeling notebook
+- `pdm_180d.csv` — 180-day industrial sensor dataset
+- `omega_eval_month.csv` — Evaluation split
+- `output/` — Generated notebook outputs
+
+## Running
+
+```bash
+jupyter notebook notebook.ipynb
+```
